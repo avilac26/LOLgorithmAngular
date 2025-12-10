@@ -1,0 +1,72 @@
+.navbar{
+    background: linear-gradient(90deg,
+    rgb(168, 85, 247),   
+    rgb(99, 102, 241),   
+    rgb(56, 189, 248)    
+    ); 
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.image{
+    margin-left: 15%;
+}
+
+.bi-emoji-grin{
+    font-size: 30px;
+    background-color: rgb(56, 189, 248); 
+    border-radius: 25%;        
+    padding: 2px 8px 2px 8px;            
+    border: 2px solid black;
+}
+
+.app-title{
+    padding: 5px;
+    font-weight: 800;
+    font-size: 18px;
+}
+
+.menu{
+    margin-right: 15%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+a{
+    border: none;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 0.8em;
+    font-weight: 800;
+    background: none;
+    transition: background-color 0.3s ease;
+} 
+
+a:hover{
+    cursor: pointer;
+    border: none;
+    background-color: rgb(168, 85, 247, 0.5);
+}
+
+a.active{
+    background-color: rgb(168, 85, 247, 1); /* Color mas oscuro que el hover */
+}
+
+@media(max-width:574px){
+    .navbar{
+    justify-content: center;
+    }
+    .image{
+    margin-left: 0;
+    }
+    .menu{
+    margin-right: 10px;
+    } 
+}

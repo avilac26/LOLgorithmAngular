@@ -1,0 +1,14 @@
+.card{
+    max-width: 600px;
+    margin: 0 auto;
+    background: linear-gradient(90deg,
+    rgb(168, 85, 247),   
+    rgb(99, 102, 241),   
+    rgb(56, 189, 248)
+    );
+    border: none;
+}
+
+.card-body{
+    justify-content: left;
+}

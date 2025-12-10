@@ -1,0 +1,30 @@
+<div class="container">
+    <div class="card text-center mt-5 mb-3 mx-auto shadow">
+        <div class="card-body pt-4  pb-5">
+            <div>
+                <div class="container mx">
+                    @if (loading==true){
+                        <div class="loading-overlay">
+                            <div class="spinner-border text-primary" role="status"></div>
+                        </div>
+                    }
+                    @else{
+                        <p class="mx-auto">{{joke.type.toUpperCase()}}</p>
+                        <h3 class="mb-4">{{joke.setup}}</h3>
+                        <h4 class="mb-4 punchline" [ngClass]="showPunchline ? 'punchline-visible' : 'punchline-hidden'">
+                            {{joke.punchline}}
+                        </h4>
+                    }
+                </div>
+                <div>
+                    @if (showPunchline == false){
+                        <button (click)="show()" class="show-hide">👁️ See Answer</button>}
+                    @else{
+                        <button (click)="hide()"class="show-hide">🙈 Hide Answer</button> 
+                    }
+                    <button (click)="getData()" class="new">🎭 New Joke</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

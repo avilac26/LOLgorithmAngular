@@ -1,0 +1,36 @@
+.container{
+    margin-top: 150px;
+}
+
+.card{
+    max-width: 800px;
+    margin: 0 auto;
+    background: linear-gradient(90deg,
+    rgb(168, 85, 247),   
+    rgb(99, 102, 241),   
+    rgb(56, 189, 248)   
+    );
+    border: none;
+}
+
+h1{
+    color: white;
+}
+
+.api-link{
+    border-radius: 5px;
+    border: 1px solid black;
+    background: white;
+}
+
+.api-link p{
+    margin: auto;
+    padding: 10px;
+    color: black;
+}
+
+@media (min-width:485px){
+    .container{
+        margin-top: 100px;
+    }
+}
